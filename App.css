@@ -1,0 +1,111 @@
+/* App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+}
+
+.app {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Each component fades in with animation */
+.component {
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  animation: fadeSlideIn 0.6s ease forwards;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Individual component colors */
+.header-comp {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+}
+
+.header-comp h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.about-comp {
+  background: #ffffff;
+  border-left: 5px solid #667eea;
+}
+
+.about-comp h2 {
+  color: #667eea;
+  margin-bottom: 12px;
+}
+
+.skills-comp {
+  background: #ffffff;
+  border-left: 5px solid #48bb78;
+}
+
+.skills-comp h2 {
+  color: #48bb78;
+  margin-bottom: 12px;
+}
+
+.skills-comp ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.skills-comp ul li {
+  background: #ebf8f1;
+  color: #276749;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.contact-comp {
+  background: #ffffff;
+  border-left: 5px solid #ed8936;
+}
+
+.contact-comp h2 {
+  color: #ed8936;
+  margin-bottom: 12px;
+}
+
+.contact-comp p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.footer-comp {
+  background: #2d3748;
+  color: #a0aec0;
+  text-align: center;
+  padding: 16px;
+  border-radius: 10px;
+}
